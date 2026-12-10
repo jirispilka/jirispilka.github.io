@@ -130,7 +130,7 @@ h2.label {
 .article strong { color: var(--text); font-weight: 500; }
 .article a { overflow-wrap: anywhere; }
 .article ul, .article ol { padding-left: 24px; display: flex; flex-direction: column; gap: 8px; }
-.article img { max-width: 100%; height: auto; background: #ffffff; border-radius: 6px; align-self: flex-start; }
+.article img { max-width: 100%; height: auto; background: #ffffff; border-radius: 6px; align-self: flex-start; filter: invert(1) hue-rotate(180deg); mix-blend-mode: lighten; }
 .article pre {
   font-family: var(--mono);
   font-size: 13px;
