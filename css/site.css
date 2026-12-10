@@ -100,6 +100,11 @@ h2.label {
 .entries .links a { padding: 8px 0; color: var(--text-muted); }
 .entries .links a:hover { color: var(--accent); }
 
+.entries > li.with-thumb { flex-direction: row; align-items: flex-start; gap: 24px; max-width: none; }
+.entries .thumb { flex: none; width: 140px; height: auto; background: #ffffff; border-radius: 4px; filter: invert(1) hue-rotate(180deg); mix-blend-mode: lighten; }
+.entries .text { flex: 1 1 0; min-width: 0; max-width: 760px; display: flex; flex-direction: column; gap: 2px; }
+.entries:has(.with-thumb) { gap: 28px; }
+
 .more { margin: 24px 0 0; font-size: 15px; }
 
 /* Long-form text */
@@ -156,5 +161,6 @@ h2.label {
 
 @media (max-width: 520px) {
   h1 { font-size: 30px; }
+  .entries .thumb { width: 72px; }
   .page { gap: 56px; }
 }
