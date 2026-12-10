@@ -1,328 +1,122 @@
 <!DOCTYPE html>
-<!--[if lt IE 8 ]>
-<html class="no-js ie ie7" lang="en"> <![endif]-->
-<!--[if IE 8 ]>
-<html class="no-js ie ie8" lang="en"> <![endif]-->
-<!--[if (gte IE 8)|!(IE)]><!-->
-<html class="no-js" lang="en"> <!--<![endif]-->
+<html lang="en">
 <head>
-
-    <!--- Basic Page Needs
-    ================================================== -->
-    <meta charset="utf-8">
-    <title>Jiri Spilka</title>
-    <meta name="description" content="AI Engineer (AI plumber) at Apify, passionate about solving practical problems with data and AI. Working on AI agents, vector database integrations, and RAG systems.">
-    <meta name="author" content="">
-
-    <!-- Mobile Specific Metas
-    ================================================== -->
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-    <!-- CSS
-    ================================================== -->
-    <link rel="stylesheet" href="css/default.css">
-    <link rel="stylesheet" href="css/layout.css">
-    <link rel="stylesheet" href="css/media-queries.css">
-
-    <!-- Script
-    ================================================== -->
-    <script src="js/modernizr.js"></script>
-
-    <!-- Favicons
-     ================================================== -->
-    <link rel="shortcut icon" href="favicon.ico">
-
+  <meta charset="utf-8">
+  <title>Jiri Spilka</title>
+  <meta name="description" content="Jiri Spilka, AI Engineer at Apify. Working on the Apify MCP server, Apify AI and evals.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500&amp;display=swap">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="shortcut icon" href="favicon.ico">
 </head>
-
 <body>
+<div class="page">
 
-<!-- Header
-================================================== -->
-<header>
-    <div class="row">
-        <div class="twelve columns">
-            <nav id="nav-wrap">
-                <a class="mobile-btn" href="#nav-wrap" title="Show navigation">Show navigation</a>
-                <a class="mobile-btn" href="#" title="Hide navigation">Hide navigation</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Jiří Spilka</a>
+    <nav class="site-nav">
+      <a href="projects.html">Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html">Teaching</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
 
-                <ul id="nav" class="nav">
-                    <li class="current"><a href="index.html">Home</a></li>
-                    <li><a href="projects.html">Projects</a></li>
-                    <li><a href="publications.html">Publications</a></li>
-                    <li><a href="teaching.html">Teaching</a></li>
-                    <li><a href="about.html">About</a></li>
-                </ul> <!-- end #nav -->
-            </nav> <!-- end #nav-wrap -->
-        </div>
-    </div>
-</header> <!-- Header End -->
+  <section class="intro">
+    <h1>Jiří Spilka</h1>
+    <p class="lead">AI Engineer at Apify. I connect the <a href="https://apify.com">Apify</a> platform to AI ecosystems: the MCP server, Apify AI and evals. Before that I built conversational AI at Concerto.ai and did research on fetal heart rate analysis at CTU in Prague.</p>
+    <p class="socials">
+      <a href="https://github.com/jirispilka" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/jiri-spilka" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://scholar.google.cz/citations?user=BE3gnNEAAAAJ&amp;hl=en" target="_blank" rel="noopener">Google Scholar</a>
+    </p>
+  </section>
 
-<!-- Page Title
-================================================== -->
-<div id="page-title-my">
-    <div class="row">
-        <div class="twelve columns align-left">
-            <h2>Jiří Spilka<span>.</span></h2>
-            <p>AI Engineer | AI Plumber | Practical problems meet data & AI 🤖💾</p>
-        </div>
-    </div>
-</div> <!-- Page Title End-->
+  <section>
+    <h2 class="label">Work at Apify</h2>
+    <ul class="rows">
+      <li><a href="https://apify.com/jakub.kopecky/actor-inspector-agent" target="_blank" rel="noopener">Actor Inspector Agent</a></li>
+      <li><a href="https://apify.com/jiri.spilka/dataset-query-engine" target="_blank" rel="noopener">Dataset Query Engine</a></li>
+      <li><a href="https://apify.com/apify/website-content-crawler" target="_blank" rel="noopener">Website Content Crawler</a></li>
+      <li><a href="https://github.com/apify/actor-vector-database-integrations" target="_blank" rel="noopener">Apify's vector database integrations</a> such as <a href="https://apify.com/apify/pinecone-integration" target="_blank" rel="noopener">Pinecone</a>, <a href="https://apify.com/apify/qdrant-integration" target="_blank" rel="noopener">Qdrant</a>, and others</li>
+      <li><a href="https://apify.com/jiri.spilka/openai-vector-store-integration" target="_blank" rel="noopener">OpenAI Vector Store Integration</a></li>
+      <li><a href="https://pypi.org/project/apify-haystack/" target="_blank" rel="noopener">Apify-Haystack Integration</a></li>
+      <li><a href="https://apify.com/apify/rag-web-browser" target="_blank" rel="noopener">RAG Web Browser</a></li>
+      <li><a href="https://github.com/apify/mcp-server-rag-web-browser" target="_blank" rel="noopener">Model Context Protocol (MCP) Server for the RAG Web Browser Actor</a></li>
+      <li><a href="https://apify.com/apify/actors-mcp-server" target="_blank" rel="noopener">Apify Model Context Protocol (MCP) Server</a></li>
+      <li><a href="https://apify.com/jiri.spilka/tester-mcp-client" target="_blank" rel="noopener">Tester Model Context Protocol (MCP) Client</a></li>
+    </ul>
+  </section>
 
-<!-- Current Work Section
-================================================== -->
-<section id="works">
-    <div class="row">
-        <div class="twelve columns align-left">
-            <h4>Work at Apify</h4><br/>
-            
-            <h5>🤖 Agents</h5>
-            <ul>
-                <li><a href="https://apify.com/jakub.kopecky/actor-inspector-agent" target="_blank">Actor Inspector Agent</a></li>
-                <li><a href="https://apify.com/jiri.spilka/dataset-query-engine" target="_blank">Dataset Query Engine</a></li>
-            </ul>
+  <section>
+    <h2 class="label">Writing</h2>
+    <ul class="rows">
+      <li><a href="https://blog.apify.com/enterprise-support-openai-assistant/" target="_blank" rel="noopener">How we built an AI salesman with the OpenAI Assistants API</a></li>
+      <li><a href="https://blog.apify.com/what-is-model-context-protocol/" target="_blank" rel="noopener">What is Anthropic's Model Context Protocol (and why does it matter)?</a></li>
+      <li><a href="https://blog.apify.com/ai-agent-workflow/" target="_blank" rel="noopener">AI agent workflow: building an agent to query Apify datasets</a></li>
+      <li><a href="https://docs.apify.com/platform/integrations#data-pipelines-etls-and-aillm-tools" target="_blank" rel="noopener">Documentation: AI Integrations</a></li>
+    </ul>
+  </section>
 
-            <h5>🎯 Projects</h5>
-            <ul>
-                <li><a href="https://github.com/apify/actor-vector-database-integrations" target="_blank">Apify's vector database integrations</a> such as
-                    <a href="https://apify.com/apify/pinecone-integration" target="_blank">Pinecone</a>,
-                    <a href="https://apify.com/apify/qdrant-integration" target="_blank">Qdrant</a>, and others</li>
-                <li><a href="https://apify.com/jiri.spilka/openai-vector-store-integration" target="_blank">OpenAI Vector Store Integration</a></li>
-                <li><a href="https://pypi.org/project/apify-haystack/" target="_blank">Apify-Haystack Integration</a></li>
-                <li><a href="https://apify.com/apify/rag-web-browser" target="_blank">RAG Web Browser</a></li>
-                <li><a href="https://github.com/apify/mcp-server-rag-web-browser" target="_blank">Model Context Protocol (MCP) Server for the RAG Web Browser Actor</a></li>
-                <li><a href="https://apify.com/apify/actors-mcp-server" target="_blank">Apify Model Context Protocol (MCP) Server</a></li>
-                <li><a href="https://apify.com/jiri.spilka/tester-mcp-client" target="_blank">Tester Model Context Protocol (MCP) Client</a></li>
-            </ul>
+  <section>
+    <h2 class="label">Selected publications</h2>
+    <ul class="entries">
+      <li>
+        <a class="title" href="http://iopscience.iop.org/article/10.1088/2057-1976/aabc64">Sparse learning for Intrapartum fetal heart rate analysis</a>
+        <span class="meta">Biomedical Physics Engineering Express 4(3) 034002, 2018</span>
+      </li>
+      <li>
+        <a class="title" href="http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7440787">Sparse Support Vector Machine for Intrapartum Fetal Heart Rate Classification</a>
+        <span class="meta">IEEE Journal of Biomedical and Health Informatics, 21(3), 664 - 671, 2017</span>
+      </li>
+      <li>
+        <a class="title" href="http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136661">Fractal Analysis and Hurst Parameter for Intrapartum Fetal Heart Rate Variability Analysis: A Versatile Alternative to Frequency Bands and LF/HF Ratio</a>
+        <span class="meta">PLoS ONE, vol. 10, no. 8, p. e0136661, 08 2015</span>
+      </li>
+      <li>
+        <a class="title" href="http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7318861&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D7318861">Intrapartum Fetal Heart Rate Classification from Trajectory in Sparse SVM feature space</a>
+        <span class="meta">Ann Int Conf IEEE Eng Med Biol Soc (EMBC), Milan, Italy, August 2015, pp. 2335--2338</span>
+      </li>
+      <li>
+        <a class="title" href="http://onlinelibrary.wiley.com/doi/10.1111/jep.12368/abstract">Agreement on intrapartum cardiotocogram recordings between expert obstetricians</a>
+        <span class="meta">Journal of Evaluation in Clinical Practice, 21(4): 694-702, 2015</span>
+      </li>
+      <li>
+        <a class="title" href="http://stacks.iop.org/0967-3334/36/1001">Combining Latent Class Analysis Labeling with Multiclass Approach for Fetal Heart Rate Categorization</a>
+        <span class="meta">Physiological Measurement 36, 1001-1024, 2015</span>
+      </li>
+      <li>
+        <a class="title" href="http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&amp;arnumber=6944208&amp;searchWithin%3Dp_Authors%3A.QT.Spilka%2C+J..QT.">Nearest-neighbor based wavelet entropy rate measures for intrapartum fetal heart rate variability</a>
+        <span class="meta">Engineering in Medicine and Biology Society (EMBC), 2014 36th Annual International Conference of the IEEE, 2813–2816, IEEE, 2014</span>
+      </li>
+      <li>
+        <a class="title" href="http://www.sciencedirect.com/science/article/pii/S1532046414000951">Analysis of obstetricians&#x27; decision making on CTG recordings</a>
+        <span class="meta">Journal of Biomedical Informatics 2014, 51:72-79, 2014</span>
+      </li>
+      <li>
+        <a class="title" href="http://www.biomedcentral.com/1471-2393/14/16">Open access intrapartum CTG database</a>
+        <span class="meta">BMC Pregnancy and Childbirth 2014 14(1):16, 2014</span>
+      </li>
+      <li>
+        <a class="title" href="http://www.sciencedirect.com/science/article/pii/S1746809411000619">Using nonlinear features for fetal heart rate classification</a>
+        <span class="meta">Biomedical Signal Processing and Control 7(4):350–357, 2012</span>
+      </li>
+      <li>
+        <a class="title" href="http://iopscience.iop.org/0967-3334/32/8/022/">Automatic evaluation of intrapartum fetal heart rate recordings: A comprehensive analysis of useful features</a>
+        <span class="meta">Physiological Measurement 32:1347–1360, 2011</span>
+      </li>
+      <li>
+        <a class="title" href="http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?arnumber=5737962">Detection of Inferior Myocardial Infarction: A Comparison of Various Decision Systems and Learning Algorithms</a>
+        <span class="meta">Computers in Cardiology volume 37, 2010</span>
+      </li>
+    </ul>
+    <p class="more"><a href="publications.html">All publications</a></p>
+  </section>
 
-            <h5>🛠️ Maintainer</h5>
-            <ul>
-                <li><a href="https://apify.com/apify/website-content-crawler" target="_blank">Website Content Crawler</a></li>
-            </ul>
+  <footer class="site-footer">&copy; 2026 Jiří Spilka</footer>
 
-            <h5>📄 Content</h5>
-            <ul>
-                <li><a href="https://blog.apify.com/enterprise-support-openai-assistant/" target="_blank">How we built an AI salesman with the OpenAI Assistants API</a></li>
-                <li><a href="https://blog.apify.com/what-is-model-context-protocol/" target="_blank">What is Anthropic's Model Context Protocol (and why does it matter)?</a></li>
-                <li><a href="https://blog.apify.com/ai-agent-workflow/" target="_blank">AI agent workflow: building an agent to query Apify datasets</a></li>
-                <li><a href="https://docs.apify.com/platform/integrations#data-pipelines-etls-and-aillm-tools" target="_blank">Documentation: AI Integrations</a></li>
-            </ul>
-        </div>
-    </div>
-</section> <!-- Current Work Section End-->
-
-<!-- publications Section
-================================================== -->
-<section id="publications">
-
-    <div class="row">
-
-        <div class="twelve columns align-left">
-
-            <h4>Selected Publications</h4><br/>
-
-            <table class="publications">
-
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Abry_2018_Biomed_Phys_Eng_Express_4_034002.png"
-                             alt="Abry2018bpex"/>
-                    </td>
-                    <td>
-                        P. Abry, J. Spilka, R. Leonarduzzi, V. Chudáček, N. Pustelnik, M. Doret
-                        <strong>Sparse learning for Intrapartum fetal heart rate analysis</strong>
-                        In <em>Biomedical Physics Engineering Express</em> 4(3) 034002, 2018.
-                        <br/>
-                        <a href="http://iopscience.iop.org/article/10.1088/2057-1976/aabc64">web</a> |
-                        <span>.pdf</span> |
-                        <a href="papers/Abry_2018_Biomed_Phys_Eng_Express_4_034002.bib">.bib</a> |
-                        <a href="papers/Abry2018BPEXresults.html">paper results</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Spilka2017jbhi.png" alt="Spilka2017jbhi"/>
-                    </td>
-                    <td>
-                        J. Spilka, J. Frecon, R. Leonarduzzi, N. Pustelnik, P. Abry, M. Doret
-                        <strong>Sparse Support Vector Machine for Intrapartum Fetal Heart Rate Classification</strong>
-                        In <em>IEEE Journal of Biomedical and Health Informatics</em>, 21(3), 664 - 671, 2017.
-                        <br/>
-                        <a href="http://ieeexplore.ieee.org/xpl/articleDetails.jsp?arnumber=7440787">web</a> |
-                        <a href="papers/Spilka2017jbhi_preprint.pdf">.pdf</a> |
-                        <a href="papers/Spilka2017jbhi.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Doret2015plosone.png" alt="Doret2015plosone"/>
-                    </td>
-                    <td>
-                        M. Doret, J. Spilka, V. Chudáček, P. Goncalves, P. Abry
-                        <strong>Fractal Analysis and Hurst Parameter for Intrapartum Fetal Heart Rate Variability
-                            Analysis:
-                            A Versatile Alternative to Frequency Bands and LF/HF Ratio</strong>
-                        In <em>PLoS ONE</em>, vol. 10, no. 8, p. e0136661, 08 2015.<br/>
-                        <a href="http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136661">web</a> |
-                        <a href="http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0136661">.pdf</a> |
-                        <a href="papers/Doret2015plosone.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Spilka2015embc.png" alt="highlights image"/>
-                    </td>
-                    <td>
-                        J. Spilka, J. Frecon, R. Leonarduzzi, N. Pustelnik, P. Abry, M. Doret
-                        <strong>Intrapartum Fetal Heart Rate Classification from Trajectory in Sparse SVM feature space</strong>
-                        In <em>Ann Int Conf IEEE Eng Med Biol Soc (EMBC)</em>, Milan, Italy, August 2015, pp. 2335--2338.<br/>
-                        <a href="http://ieeexplore.ieee.org/xpl/login.jsp?tp=&arnumber=7318861&url=http%3A%2F%2Fieeexplore.ieee.org%2Fxpls%2Fabs_all.jsp%3Farnumber%3D7318861">web</a>
-                        | <span>.pdf</span> |
-                        <a href="papers/Spilka2015embc.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Hruban2015jep.png" alt="highlights image"/>
-                    </td>
-                    <td>
-                        L. Hruban, J. Spilka, V. Chudáček, P. Janků, et al.
-                        <strong>Agreement on intrapartum cardiotocogram recordings between expert obstetricians</strong>
-                        In <em>Journal of Evaluation in Clinical Practice</em>, 21(4): 694-702, 2015.<br/>
-                        <a href="http://onlinelibrary.wiley.com/doi/10.1111/jep.12368/abstract">web</a> |
-                        <span>.pdf</span> |
-                        <a href="papers/Hruban2015jep.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Karvelis2015pm.png" alt="highlights image"/>
-                    </td>
-
-                    <td>
-                        P. Karvelis, J. Spilka, G. Georgoulas, V. Chudáček, C. Stylios, L. Lhotská
-                        <strong>Combining Latent Class Analysis Labeling with Multiclass Approach for Fetal Heart Rate Categorization</strong>
-                        In <em>Physiological Measurement 36</em>, 1001-1024, 2015.<br/>
-                        <a href="http://stacks.iop.org/0967-3334/36/1001">web</a> | <span>.pdf</span> |
-                        <a href="papers/Karvelis2015pm.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Spilka2014embc.png" alt="highlights image"/>
-                    </td>
-                    <td>
-                        J. Spilka, S.G. Roux, N.B. Garnier, P. Abry, P. Goncalves, and M. Doret
-                        <strong>Nearest-neighbor based wavelet entropy rate measures for intrapartum fetal heart rate variability</strong>
-                        In <em>Engineering in Medicine and Biology Society (EMBC), 2014 36th Annual International
-                        Conference of the IEEE</em>, 2813–2816, IEEE, 2014.<br/>
-                        <a href="http://ieeexplore.ieee.org/xpl/articleDetails.jsp?tp=&amp;arnumber=6944208&amp;searchWithin%3Dp_Authors%3A.QT.Spilka%2C+J..QT.">web</a>
-                        |
-                        <span>.pdf</span> | <a href="papers/Spilka2014embc.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Spilka2014_JBI.svg" alt="highlights image"/>
-                    </td>
-                    <td>
-                        J. Spilka, V. Chudáček, P. Janků, L. Hruban, M. Burša, M. Huptych, L. Zach, L. Lhotská.
-                        <strong>Analysis of obstetricians' decision making on CTG recordings.</strong>
-                        <em>Journal of Biomedical Informatics 2014</em>, 51:72-79, 2014 <br/>
-                        <a href="http://www.sciencedirect.com/science/article/pii/S1532046414000951">web</a> |
-                        <a href="papers/Spilka2014_JBI_AAM.pdf">.pdf</a> | <a href="papers/Spilka2014_JBI.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Chudacek2014.png" alt="highlights image"/>
-                    </td>
-                    <td>
-                        V. Chudáček, J. Spilka, M. Burša, P. Janků, L. Hruban, M. Huptych, L. Lhotská.
-                        <strong>Open access intrapartum CTG database.</strong>
-                        <em>BMC Pregnancy and Childbirth 2014</em> 14(1):16, 2014.<br/>
-                        <a href="http://www.biomedcentral.com/1471-2393/14/16" style="">web</a> |
-                        <a href="http://www.biomedcentral.com/1471-2393/14/16">.pdf</a> | <a href="papers/Chudacek2014_bmc.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Spilka2012.png" alt="highlights image"/>
-                    </td>
-                    <td>
-                        J. Spilka, V. Chudáček, M. Koucký, L. Lhotská, M. Huptych, P. Janků, G. Georgoulas, C. Stylios.
-                        <strong>Using nonlinear features for fetal heart rate classification.</strong>
-                        <em>Biomedical Signal Processing and Control</em> 7(4):350–357, 2012.<br/>
-                        <a href="http://www.sciencedirect.com/science/article/pii/S1746809411000619">web</a> |
-                        <a href="papers/Spilka2012_AAM.pdf">.pdf</a> | <a href="papers/Spilka2012.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Chudacek2011.png" alt="highlights image"/>
-                    </td>
-                    <td>
-                        V. Chudáček, J. Spilka, P. Janků, M. Koucký, L. Lhotská, and M. Huptych.
-                        <strong>Automatic evaluation of intrapartum fetal heart rate recordings:
-                            A comprehensive analysis of useful features. </strong>
-                        <em>Physiological Measurement</em> 32:1347–1360, 2011.<br/>
-                        <a href="http://iopscience.iop.org/0967-3334/32/8/022/">web</a> |
-                        <a href="papers/Chudacek2011_preprint.pdf">.pdf</a> | <a href="papers/Chudacek2011.bib">.bib</a>
-                    </td>
-                </tr>
-                <tr>
-                    <td>
-                        <img class="paper" src="papers/Spilka2010_cinc.png" alt="highlights image"/>
-                    </td>
-                    <td>
-                        J. Spilka, V. Chudáček, V. Kužílek, L. Lhotská, and M. Hanuliak.
-                        <strong>Detection of Inferior Myocardial Infarction: A Comparison of Various Decision Systems
-                            and Learning Algorithms. </strong>
-                        In <em>Computers in Cardiology</em> volume 37, 2010<br/>
-                        <a href="http://ieeexplore.ieee.org/xpl/abstractAuthors.jsp?arnumber=5737962">web</a> |
-                        <a href="http://cinc.org/archives/2010/pdf/0273.pdf">.pdf</a> | <a
-                            href="papers/Spilka2010_cinc.bib">.bib</a>
-                    </td>
-                </tr>
-
-            </table>
-
-        </div>
-
-    </div>
-
-</section> <!-- Info Section End-->
-
-<!-- footer
-================================================== -->
-<footer>
-    <div class="row">
-        <div class="twelve columns">
-            <ul class="footer-nav">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="publications.html">Publications</a></li>
-                <li><a href="teaching.html">Teaching</a></li>
-                <li><a href="about.html">About</a></li>
-            </ul>
-
-            <ul class="copyright">
-                <li>Copyright &copy; 2024 Jiri Spilka</li>
-                <li>Design by <a href="http://www.styleshout.com/">Styleshout</a></li>
-            </ul>
-        </div>
-    </div>
-</footer> <!-- Footer End-->
-
-<!-- Java Script
-================================================== -->
-<script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-<script>window.jQuery || document.write('<script src="js/jquery-1.10.2.min.js"><\/script>')</script>
-<script type="text/javascript" src="js/jquery-migrate-1.2.1.min.js"></script>
-
-<script src="js/jquery.flexslider.js"></script>
-<script src="js/doubletaptogo.js"></script>
-<script src="js/init.js"></script>
-
+</div>
 </body>
-
 </html>

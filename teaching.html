@@ -1,135 +1,59 @@
 <!DOCTYPE html>
-<!--[if lt IE 8 ]><html class="no-js ie ie7" lang="en"> <![endif]-->
-<!--[if IE 8 ]><html class="no-js ie ie8" lang="en"> <![endif]-->
-<!--[if (gte IE 8)|!(IE)]><!--><html class="no-js" lang="en"> <!--<![endif]-->
+<html lang="en">
 <head>
-
-   <!--- Basic Page Needs
-   ================================================== -->
-   <meta charset="utf-8">
-	<title>Jiri Spilka - software</title>
-	<meta name="description" content="">
-	<meta name="author" content="">
-
-   <!-- Mobile Specific Metas
-   ================================================== -->
-	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-
-	<!-- CSS
-    ================================================== -->
-   <link rel="stylesheet" href="css/default.css">
-	<link rel="stylesheet" href="css/layout.css">
-   <link rel="stylesheet" href="css/media-queries.css">
-
-   <!-- Script
-   ================================================== -->
-	<script src="js/modernizr.js"></script>
-
-   <!-- Favicons
-	================================================== -->
-	<link rel="shortcut icon" href="favicon.ico" >
-
+  <meta charset="utf-8">
+  <title>Jiri Spilka - teaching</title>
+  <meta name="description" content="Courses taught and theses supervised by Jiri Spilka at the Czech Technical University in Prague.">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=JetBrains+Mono:wght@400;500&amp;family=Space+Grotesk:wght@500&amp;display=swap">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="shortcut icon" href="favicon.ico">
 </head>
-
 <body>
+<div class="page">
 
-   <!-- Header
-   ================================================== -->
-   <header>
-       <div class="row">
-           <div class="twelve columns">
-               <nav id="nav-wrap">
-                   <a class="mobile-btn" href="#nav-wrap" title="Show navigation">Show navigation</a>
-                   <a class="mobile-btn" href="#" title="Hide navigation">Hide navigation</a>
+  <header class="site-header">
+    <a class="site-name" href="index.html">Jiří Spilka</a>
+    <nav class="site-nav">
+      <a href="projects.html">Projects</a>
+      <a href="publications.html">Publications</a>
+      <a href="teaching.html" aria-current="page">Teaching</a>
+      <a href="about.html">About</a>
+    </nav>
+  </header>
 
-                   <ul id="nav" class="nav">
-                       <li><a href="index.html">Home</a></li>
-                       <li><a href="projects.html">Projects</a></li>
-                       <li><a href="publications.html">Publications</a></li>
-                       <li class="current"><a href="teaching.html">Teaching</a></li>
-                       <li><a href="about.html">About</a></li>
-                   </ul> <!-- end #nav -->
-               </nav> <!-- end #nav-wrap -->
-           </div>
-       </div>
-   </header> <!-- Header End -->
+  <section class="intro">
+    <h1>Teaching</h1>
+  </section>
 
-   <!-- Page Title
-   ================================================== -->
-   <div id="page-title-my">
+  <section>
+    <h2 class="label">Courses</h2>
+    <ul class="entries">
+      <li><a class="title" href="https://cw.fel.cvut.cz/b202/courses/ui/start">Artificial Intelligence</a><span class="meta">2015–2021, Department of Cybernetics, Czech Technical University in Prague</span></li>
+      <li><span class="title">Biomedical signal processing</span><span class="meta">2013–2017, accreditation courses</span></li>
+      <li><span class="title">Medical informatics</span><span class="meta">2012–2013, Department of Cybernetics, Czech Technical University in Prague</span></li>
+    </ul>
+  </section>
 
-      <div class="row">
-        <div class="twelve columns align-left">             
-            <h2>Teaching<span>.</span></h2>
+  <section>
+    <h2 class="label">Supervised theses</h2>
+    <ul class="entries">
+      <li><a class="title" href="https://dspace.cvut.cz/handle/10467/100875">Intent detection module for a conversational assistant</a><span class="meta">2022, Daria Ozerova, master thesis</span></li>
+      <li><a class="title" href="https://dspace.cvut.cz/handle/10467/92800">Classification of Intrapartum Fetal Heart Rate Signals</a><span class="meta">2020, Mohamed Safwat, bachelor thesis</span></li>
+      <li><a class="title" href="https://dspace.cvut.cz/handle/10467/82663">Text summarization for chatbots</a><span class="meta">2019, Matyáš Lusting, master thesis</span></li>
+      <li><a class="title" href="https://dspace.cvut.cz/handle/10467/77029">Semantic sentence similarity for intent recognition task</a><span class="meta">2018, Tomáš Brich, master thesis</span></li>
+      <li><span class="title">Text summarization</span><span class="meta">2018, Felix Staudigl, semester project</span></li>
+      <li><span class="title">Text classification within active learning framework for NLP</span><span class="meta">2017, Till Schöpe, semester project</span></li>
+      <li><a class="title" href="https://dspace.cvut.cz/handle/10467/23697">Application of Bayesian Approach to ECG Classification</a><span class="meta">2014, Tomas Faflik, master thesis</span></li>
+      <li><span class="title">Advanced signal processing for health care CTG</span><span class="meta">2013, Amanda Gomez, internship</span></li>
+      <li><span class="title">Cognitive shadow analysis</span><span class="meta">2013, Amelie Graftieaux, internship</span></li>
+    </ul>
+  </section>
 
-         </div>
-      </div>
-   </div> <!-- Page Title End-->
+  <footer class="site-footer">&copy; 2026 Jiří Spilka</footer>
 
-<!-- Content
-================================================== -->
-<section id="info">
-    <div class="row">
-         
-        <div class="twelve columns">
-
-            <h5 id="courses">Courses</h5>
-            <ul>
-                <li>2015 - 2021 <a href="https://cw.fel.cvut.cz/b202/courses/ui/start">Artificial Intelligence</a>,
-                    Department of Cybernetics, Czech Technical University in Prague</li>
-                <li>2013 - 2017 Biomedical signal processing (accreditation courses)</li>
-                <li>2012 - 2013 Medical informatics, Department of Cybernetics, Czech Technical University in Prague</li>
-            </ul>
-
-            <h5 id="supervised-theses">Supervised theses</h5>
-            <ul>
-                <li>2022 - Daria Ozerova - <a href="https://dspace.cvut.cz/handle/10467/100875">Intent detection module for a conversational assistant</a> (master thesis)</li>
-                <li>2020 - Mohamed Safwat - <a href="https://dspace.cvut.cz/handle/10467/92800">Classification of Intrapartum Fetal Heart Rate Signals</a> (bachelor thesis)</li>
-                <li>2019 - Matyáš Lusting - <a href="https://dspace.cvut.cz/handle/10467/82663">Text summarization for chatbots</a> (master thesis)</li>
-                <li>2018 - Tomáš Brich - <a href="https://dspace.cvut.cz/handle/10467/77029">Semantic sentence similarity for intent recognition task</a> (master thesis)</li>
-                <li>2018 - Felix Staudigl - Text summarization (semester project)</li>
-                <li>2017 - Till Schöpe - Text classification within active learning framework for NLP (semester project)</li>
-                <li>2014 - Tomas Faflik - <a href="https://dspace.cvut.cz/handle/10467/23697">Application of Bayesian Approach to ECG Classification</a> (master thesis)</li>
-                <li>2013 - Amanda Gomez - Advanced signal processing for health care CTG (internship)</li>
-                <li>2013 - Amelie Graftieaux - Cognitive shadow analysis (internship)</li>
-            </ul>
-
-            
-        </div>   
-    </div>         
-</section>        
-
-   <!-- footer
-   ================================================== -->
-   <footer>
-       <div class="row">
-           <div class="twelve columns">
-               <ul class="footer-nav">
-                   <li><a href="index.html">Home</a></li>
-                   <li><a href="projects.html">Projects</a></li>
-                   <li><a href="publications.html">Publications</a></li>
-                   <li><a href="teaching.html">Teaching</a></li>
-                   <li><a href="about.html">About</a></li>
-               </ul>
-
-               <ul class="copyright">
-                   <li>Copyright &copy; 2024 Jiri Spilka</li>
-                   <li>Design by <a href="http://www.styleshout.com/">Styleshout</a></li>
-               </ul>
-           </div>
-       </div>
-   </footer> <!-- Footer End-->
-
-   <!-- Java Script
-   ================================================== -->
-   <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-   <script>window.jQuery || document.write('<script src="js/jquery-1.10.2.min.js"><\/script>')</script>
-   <script type="text/javascript" src="js/jquery-migrate-1.2.1.min.js"></script>
-
-   <script src="js/jquery.flexslider.js"></script>
-   <script src="js/doubletaptogo.js"></script>
-   <script src="js/init.js"></script>
-
+</div>
 </body>
-
 </html>
