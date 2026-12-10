@@ -26,7 +26,7 @@
 
   <section class="intro">
     <h1>Jiří Spilka</h1>
-    <p class="lead">AI Engineer at Apify. I connect the <a href="https://apify.com">Apify</a> platform to AI ecosystems: the MCP server, Apify AI and evals. Before that I built conversational AI at Concerto.ai and did research on fetal heart rate analysis at CTU in Prague.</p>
+    <p class="lead">AI Engineer (AI plumber) at Apify. I connect the <a href="https://apify.com">Apify</a> platform to AI ecosystems: the MCP server, Apify AI and evals. Before that I built conversational AI at Concerto.ai and did research on fetal heart rate analysis at CTU in Prague.</p>
     <p class="socials">
       <a href="https://github.com/jirispilka" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/jiri-spilka" target="_blank" rel="noopener">LinkedIn</a>
@@ -36,27 +36,35 @@
 
   <section>
     <h2 class="label">Work at Apify</h2>
-    <ul class="rows">
-      <li><a href="https://apify.com/jakub.kopecky/actor-inspector-agent" target="_blank" rel="noopener">Actor Inspector Agent</a></li>
-      <li><a href="https://apify.com/jiri.spilka/dataset-query-engine" target="_blank" rel="noopener">Dataset Query Engine</a></li>
-      <li><a href="https://apify.com/apify/website-content-crawler" target="_blank" rel="noopener">Website Content Crawler</a></li>
-      <li><a href="https://github.com/apify/actor-vector-database-integrations" target="_blank" rel="noopener">Apify's vector database integrations</a> such as <a href="https://apify.com/apify/pinecone-integration" target="_blank" rel="noopener">Pinecone</a>, <a href="https://apify.com/apify/qdrant-integration" target="_blank" rel="noopener">Qdrant</a>, and others</li>
-      <li><a href="https://apify.com/jiri.spilka/openai-vector-store-integration" target="_blank" rel="noopener">OpenAI Vector Store Integration</a></li>
-      <li><a href="https://pypi.org/project/apify-haystack/" target="_blank" rel="noopener">Apify-Haystack Integration</a></li>
-      <li><a href="https://apify.com/apify/rag-web-browser" target="_blank" rel="noopener">RAG Web Browser</a></li>
-      <li><a href="https://github.com/apify/mcp-server-rag-web-browser" target="_blank" rel="noopener">Model Context Protocol (MCP) Server for the RAG Web Browser Actor</a></li>
-      <li><a href="https://apify.com/apify/actors-mcp-server" target="_blank" rel="noopener">Apify Model Context Protocol (MCP) Server</a></li>
-      <li><a href="https://apify.com/jiri.spilka/tester-mcp-client" target="_blank" rel="noopener">Tester Model Context Protocol (MCP) Client</a></li>
+    <ul class="entries">
+      <li>
+        <a class="title" href="https://github.com/apify/apify-mcp-server" target="_blank" rel="noopener">Apify MCP server</a>
+        <span class="meta">Gives AI agents access to thousands of Apify Actors. I built it in January 2025 and maintain it: Streamable HTTP and the hosted server, MCP Apps in ChatGPT and Claude, the stateless MCP spec, web-fetch and web-search tools, Server Actors.</span>
+        <span class="links"><a href="https://github.com/apify/apify-mcp-server" target="_blank" rel="noopener">github</a><a href="https://github.com/apify/apify-mcp-server/stargazers" target="_blank" rel="noopener">20k stars</a><a href="https://mcp.apify.com" target="_blank" rel="noopener">mcp.apify.com</a></span>
+      </li>
+      <li>
+        <span class="title">Apify AI</span>
+        <span class="meta">The agent chat on apify.com. It finds, runs and builds Actors for you.</span>
+      </li>
+      <li>
+        <span class="title">Evals</span>
+        <span class="meta">Evals that test the MCP server and Apify AI, in CI and on production conversations.</span>
+      </li>
+      <li>
+        <a class="title" href="https://apify.com/apify/rag-web-browser" target="_blank" rel="noopener">RAG Web Browser</a>
+        <span class="meta">A web browser for AI agents and RAG pipelines. It searches Google, scrapes the top pages and returns them as Markdown.</span>
+      </li>
     </ul>
   </section>
 
   <section>
     <h2 class="label">Writing</h2>
     <ul class="rows">
-      <li><a href="https://blog.apify.com/enterprise-support-openai-assistant/" target="_blank" rel="noopener">How we built an AI salesman with the OpenAI Assistants API</a></li>
-      <li><a href="https://blog.apify.com/what-is-model-context-protocol/" target="_blank" rel="noopener">What is Anthropic's Model Context Protocol (and why does it matter)?</a></li>
+      <li><a href="https://blog.apify.com/mcp-stateless-migration/" target="_blank" rel="noopener">Migrating the Apify MCP Server to the new stateless spec</a></li>
+      <li><a href="https://blog.apify.com/how-to-build-an-ai-agent/" target="_blank" rel="noopener">How to build and monetize an AI agent on Apify</a></li>
+      <li><a href="https://blog.apify.com/what-is-model-context-protocol/" target="_blank" rel="noopener">What is MCP? Insights from the Developers Summit</a></li>
       <li><a href="https://blog.apify.com/ai-agent-workflow/" target="_blank" rel="noopener">AI agent workflow: building an agent to query Apify datasets</a></li>
-      <li><a href="https://docs.apify.com/platform/integrations#data-pipelines-etls-and-aillm-tools" target="_blank" rel="noopener">Documentation: AI Integrations</a></li>
+      <li><a href="https://blog.apify.com/enterprise-support-openai-assistant/" target="_blank" rel="noopener">How we built an AI salesman with the OpenAI Assistants API</a></li>
     </ul>
   </section>
 
