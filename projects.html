@@ -28,41 +28,63 @@
     <h1>Projects</h1>
   </section>
 
-  <section class="projects">
-    <article class="project">
-      <h2><a href="https://github.com/jirispilka/fastapi-pydantic-v2-benchmark" target="_blank" rel="noopener">Enhanced Speed in FastAPI Response Serialization with Pydantic v2</a></h2>
-      <p>We used to have a simple suite (benchmark) to understand how FastAPI is internally serializing JSON/Pydantic data when it is returned. To handle large responses, we had to employ several workaround strategies. With pydantic v2 and its excellent performance, custom responses are no longer required. Checkout out the <a href="https://github.com/jirispilka/fastapi-pydantic-v2-benchmark" target="_blank" rel="noopener">results.</a></p>
-    </article>
+  <section>
+    <h2 class="label">Fetal heart rate research</h2>
+    <ul class="entries project-list">
+      <li class="with-thumb">
+        <a href="projects/CTU_UHB_database.html"><img class="thumb" src="papers/Chudacek2014.png" alt="" loading="lazy"></a>
+        <div class="text">
+          <a class="title" href="projects/CTU_UHB_database.html">Open access intrapartum CTG database (CTU-UHB)</a>
+          <span class="meta">552 cardiotocography (CTG) recordings, selected from 9,164 recorded between 2010 and 2012 at the University Hospital in Brno. Built with the Czech Technical University in Prague.</span>
+          <span class="links"><a href="projects/CTU_UHB_database.html">details</a><a href="https://physionet.org/content/ctu-uhb-ctgdb/" target="_blank" rel="noopener">data</a><a href="http://www.biomedcentral.com/1471-2393/14/16" target="_blank" rel="noopener">paper</a></span>
+        </div>
+      </li>
+      <li class="with-thumb">
+        <a href="projects/Expert_annotations_ctu_uhb_db.html"><img class="thumb" src="images/AnnotationWorkflow.png" alt="" loading="lazy"></a>
+        <div class="text">
+          <a class="title" href="projects/Expert_annotations_ctu_uhb_db.html">Expert annotations for the CTU-UHB database</a>
+          <span class="meta">Nine obstetricians from Czech university hospitals rated the CTG recordings as normal, suspicious or pathological, using FIGO criteria, in the CTGAnnotator tool.</span>
+          <span class="links"><a href="projects/Expert_annotations_ctu_uhb_db.html">details</a></span>
+        </div>
+      </li>
+      <li class="with-thumb">
+        <a href="https://github.com/jirispilka/CTGViewer" target="_blank" rel="noopener"><img class="thumb" src="assets/CTGViewer.png" alt="" loading="lazy"></a>
+        <div class="text">
+          <a class="title" href="https://github.com/jirispilka/CTGViewer" target="_blank" rel="noopener">CTGViewer</a>
+          <span class="meta">A viewer for the CTU-UHB recordings. It shows fetal heart rate, uterine contractions and clinical information, without Matlab.</span>
+          <span class="links"><a href="https://github.com/jirispilka/CTGViewer" target="_blank" rel="noopener">github</a></span>
+        </div>
+      </li>
+      <li class="with-thumb">
+        <a href="assets/PartogramCopy.png"><img class="thumb" src="assets/PartogramCopy.png" alt="" loading="lazy"></a>
+        <div class="text">
+          <span class="title">PartogramCopy</span>
+          <span class="meta">Copies labour data from paper records into an SQLite database: outcome (pH, BE, BDecf), fetal heart rate evaluation, drugs and progress of labour. Python with PyQt and PyQwt.</span>
+        </div>
+      </li>
+    </ul>
+  </section>
 
-    <article class="project">
-      <h2><a href="projects/CTU_UHB_database.html">Open access intrapartum CTG database (CTU-UHB database)</a></h2>
-      <a href="projects/CTU_UHB_database.html"><img src="papers/Chudacek2014.png" alt="CTU-UHB database paper"></a>
-      <p>The database, from the Czech Technical University (CTU) in Prague and the University Hospital in Brno (UHB), contains 552 cardiotocography (CTG) recordings, which were carefully selected from 9164 recordings collected between 2010 and 2012 at UHB.</p>
-    </article>
-
-    <article class="project">
-      <h2><a href="projects/Expert_annotations_ctu_uhb_db.html">Expert annotations for the CTU-UHB database</a></h2>
-      <img src="images/AnnotationWorkflow.png" alt="Annotation workflow">
-      <p>The CTGAnnotator was used to obtain annotation of the CTG recordings from nine expert-obstetricians. The CTGAnnotator presented the CTG trace in form of consecutive 30-minute windows together with basic clinical information. Each window was expected to be evaluated based on FIGO criteria by assigning it to one of the three classes (Normal/Suspicious/Pathological). All obstetricians working on delivery wards of six Obstetrics and Gynecology Departments of all the University Hospitals in the Czech Republic have been currently practicing delivery ward doctors with median experience of 15 years (minimum 10, maximum 33).</p>
-    </article>
-
-    <article class="project">
-      <h2><a href="https://github.com/jirispilka/CTGViewer" target="_blank" rel="noopener">CTGViewer</a></h2>
-      <img class="thumb" src="assets/CTGViewer.png" alt="CTGViewer">
-      <p>The CTGViewer allows browsing of cardiotographic records from the CTG database <a href="http://physionet.org/physiobank/database/ctu-uhb-ctgdb/" target="_blank" rel="noopener">(CTU-UHB database)</a>. Its purpose is to display a fetal heart rate and uterine contractions together with a clinical information without the need of Matlab.</p>
-    </article>
-
-    <article class="project">
-      <h2><a href="https://github.com/jirispilka/latex-tikz-table" target="_blank" rel="noopener">Latex table with the TikZ package</a></h2>
-      <a href="assets/latex_tikz_table_minimal.png"><img src="assets/latex_tikz_table_minimal.png" alt="TikZ table example"></a>
-      <p>The <a href="http://sourceforge.net/projects/pgf/">TikZ package</a> is interface to PGF macro package. It allows to produce nice graphic plots in latex. The example below shows how to use this packages to produce a fancy table that is easily readable. The values in table are in median with confidence intervals.<br>Source code with pdf examples: <a href="https://github.com/spilkjir/latex-tikz-table">latex-tikz-table</a></p>
-    </article>
-
-    <article class="project">
-      <h2>PartogramCopy</h2>
-      <a href="assets/PartogramCopy.png"><img class="thumb" src="assets/PartogramCopy.png" alt="PartogramCopy"></a>
-      <p>The PartogramCopy was used to obtain data from paper documentation. It is able to save information to relational database (SQLlite). The PartogramCopy can save the following data: labour outcome as measured by pH, BE, or BDecf, evaluation of fetal heart rate records (normal, suspicious, pathological), drugs administered, and progress of labour. The application is written in python with PyQt bindings and PyQwt library.</p>
-    </article>
+  <section>
+    <h2 class="label">Other</h2>
+    <ul class="entries project-list">
+      <li class="with-thumb">
+        <span class="thumb thumb-text" aria-hidden="true">FastAPI</span>
+        <div class="text">
+          <a class="title" href="https://github.com/jirispilka/fastapi-pydantic-v2-benchmark" target="_blank" rel="noopener">FastAPI response serialization with Pydantic v2</a>
+          <span class="meta">A benchmark of how FastAPI serializes large JSON responses. With Pydantic v2, the custom response workarounds are no longer needed.</span>
+          <span class="links"><a href="https://github.com/jirispilka/fastapi-pydantic-v2-benchmark" target="_blank" rel="noopener">github</a></span>
+        </div>
+      </li>
+      <li class="with-thumb">
+        <a href="assets/latex_tikz_table_minimal.png"><img class="thumb" src="assets/latex_tikz_table_minimal.png" alt="" loading="lazy"></a>
+        <div class="text">
+          <a class="title" href="https://github.com/jirispilka/latex-tikz-table" target="_blank" rel="noopener">LaTeX table with TikZ</a>
+          <span class="meta">A readable results table in LaTeX: medians with confidence intervals drawn as small bars, made with the <a href="https://github.com/pgf-tikz/pgf" target="_blank" rel="noopener">TikZ package</a>.</span>
+          <span class="links"><a href="https://github.com/jirispilka/latex-tikz-table" target="_blank" rel="noopener">github</a></span>
+        </div>
+      </li>
+    </ul>
   </section>
 
   <footer class="site-footer">&copy; 2026 Jiří Spilka</footer>
